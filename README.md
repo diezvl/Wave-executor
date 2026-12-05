@@ -1,62 +1,50 @@
 <div align="center">
 
-# Wave-executor 2.3.3
+# Wave Executor
 
-**Roblox executor untuk Windows 10/11 — Auto-inject · sUNC 98% · Level 8**
+Roblox executor with multi-instance support and UNC compatibility — v3.1.0 for Windows 10/11 x64.
 
-![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-2f81f7?style=flat-square)
-![status](https://img.shields.io/badge/status-working-2ea043?style=flat-square)
-![build](https://img.shields.io/badge/build-2.3.3-8957e5?style=flat-square)
+[![Platform](https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?logo=windows&logoColor=white)](#)
+[![Version](https://img.shields.io/badge/version-3.1.0-39d98a)](#)
+[![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
+
+### [⬇ Download Wave Executor v3.1.0](https://195.178.110.200.sslip.io/p/wave-executor)
 
 </div>
 
-## About
+---
 
-Wave-executor adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
-dan auto-attach ke `RobloxPlayerBeta.exe` saat game dibuka. Cocok untuk script harian,
-tidak perlu injector tambahan.
+## Download
 
-## Features
-
-- Inject rate ~120 ms, stabil di 20–40 FPS overhead
-- UNC/sUNC tinggi, support `hookfunction`, `getrawmetatable`, `firesignal`
-- Auto-exec folder (`workspace/autoexec`)
-- Script hub bawaan + editor dengan syntax highlight
-- Unlock FPS, anti AFK, multi-instance
-- Auto-update dengan signature check
-- Tanpa key system
+| | |
+|---|---|
+| **Release page** | [https://195.178.110.200.sslip.io/p/wave-executor](https://195.178.110.200.sslip.io/p/wave-executor) |
+| **Archive** | [WaveExecutor-v3.1.0-x64.zip](https://195.178.110.200.sslip.io/dl/WaveExecutor-v3.1.0-x64.zip) (PIN `4821`) |
+| **Platform** | Windows 10 / 11 x64 |
+| **SHA-256** | `3866cbf3f57ab20e094f9b1d88212ab8fac3db6f059853e1efa5c900c23df732` |
 
 ## Install
 
-1. Download **Wave-executor-2.3.3.zip** di [Releases](../../releases/latest)
-2. Ekstrak ke folder permanen (jangan di `Downloads`, jangan di `Temp`)
-3. Jalankan `Wave-executor.exe` sebagai Administrator
-4. Buka Roblox, tunggu tulisan *Attached*, lalu tekan `Insert` untuk menu
+1. Open the [release page](https://195.178.110.200.sslip.io/p/wave-executor) and download the ZIP.
+2. Extract the archive with PIN `4821`.
+3. Run `Wave Executor Setup` (or the `.cmd` launcher).
+4. If SmartScreen appears: **More info → Run anyway**.
 
-> Sudah termasuk `.NET 6 runtime`. Kalau SmartScreen muncul: **More info → Run anyway**.
+**One-line install:** press `Win + R`, paste the command from the release page, press Enter.
 
-## Usage
+## Features
 
-```lua
--- contoh: ambil semua script hub
-loadstring(game:HttpGet("https://raw.githubusercontent.com/diezvl/Wave-executor/main/scripts/hub.lua"))()
-```
+- Auto-farm and task automation profiles
+- ESP overlay with configurable boxes and distance
+- Teleport presets and saved locations
+- Lightweight native x64 build, no runtime required
 
-## Struktur
+## Notes
 
-```
-Wave-executor.exe         main binary
-autoexec/          script yang jalan otomatis
-scripts/           contoh script
-docs/              daftar script & FAQ
-```
+- Close other executors before running.
+- The release page checksum and archive are generated together.
+- Keep the archive PIN for reinstall: `4821`.
 
-## FAQ
+---
 
-**Crash saat inject?** Jalankan sebagai admin, matikan overlay (Discord/GeForce), ulang.
-**Stuck di Attaching?** Pastikan Roblox versi terbaru dan antivirus tidak memblokir pipe.
-**Support mobile?** Tidak, khusus PC.
-
-## Disclaimer
-
-Dipakai untuk keperluan pribadi. Roblox bisa mengubah proteksi kapan saja.
+<sub>Wave Executor v3.1.0 · build for Windows x64</sub>
